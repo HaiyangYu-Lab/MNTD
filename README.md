@@ -34,4 +34,4 @@ Based on Xu et al., [Detecting AI Trojans Using Meta Neural Analysis](https://ar
 and the GBD adaptation. [Authors' repository](https://github.com/AI-secure/Meta-Nerual-Trojan-Detection).
 This rewrite retains query tuning, batch statistics and the two-layer head.
 It introduces stratified splits, validation-based selection and calibration,
-and a configurable CLI. Redistribution rights remain under review.
+and a configurable CLI. The maintainer authorized publication of this standalone adaptation. The cited upstream repository did not provide an explicit license when checked; no upstream license or additional licensing grant is asserted.
